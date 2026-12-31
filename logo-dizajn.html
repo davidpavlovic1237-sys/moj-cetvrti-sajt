@@ -22,18 +22,20 @@
     .back:hover { text-decoration: underline; }
     h1 { font-size: 2.2rem; margin-bottom: 10px; }
     .subtitle { color: #a1a1aa; margin-bottom: 36px; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 24px;
-    }
-    .logo-card {
-      background: #18181b;
-      border: 1px solid #27272a;
-      border-radius: 14px;
-      padding: 28px 20px;
-      text-align: center;
-    }
+  .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+.logo-card {
+  background: #18181b;
+  border: 1px solid #27272a;
+  border-radius: 14px;
+  padding: 28px 20px;
+  text-align: center;
+  align-self: start;
+  
     .preview {
       height: 150px;
       display: flex;
