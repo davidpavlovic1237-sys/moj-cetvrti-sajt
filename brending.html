@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brending – MojStudio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f0f11;
+      color: #f4f4f5;
+      padding: 40px 8%;
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 32px;
+      color: #60a5fa;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .back:hover { text-decoration: underline; }
+    h1 { font-size: 2.2rem; margin-bottom: 10px; }
+    .subtitle { color: #a1a1aa; margin-bottom: 36px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(240px, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+    .card {
+      background: #18181b;
+      border: 1px solid #27272a;
+      border-radius: 14px;
+      padding: 24px;
+    }
+    h3 { margin-bottom: 8px; font-size: 1.2rem; }
+    p { color: #a1a1aa; font-size: 0.95rem; line-height: 1.5; }
+    @media (max-width: 640px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="back" href="index.html">← Nazad na početnu</a>
+  <h1>Brending</h1>
+  <p class="subtitle">Boje, tipografija, smernice i vizuelni identiteti.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Palete boja</h3>
+      <p>Primarne i sekundarne nijanse sa kontrastom za web i štampu.</p>
+    </div>
+    <div class="card">
+      <h3>Tipografija</h3>
+      <p>Hijerarhija naslova, paragrafa i pravila za čitljivost.</p>
+    </div>
+    <div class="card">
+      <h3>Brand book</h3>
+      <p>Pravila upotrebe logotipa, razmaci i zabranjene varijante.</p>
+    </div>
+    <div class="card">
+      <h3>Materijali</h3>
+      <p>Vizitkarte, objave za mreže i pakovanja u pripremi.</p>
+    </div>
+  </div>
+</body>
+</html>
